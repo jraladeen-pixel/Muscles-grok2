@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a73e8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Muscle Map 3D" />
+  <meta name="description" content="Rotate a 3D body and tap muscles to see the best exercises." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <title>Muscle Map 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Muscle Map 3D</h1>
+    <p>Drag to rotate · Tap a muscle for details</p>
+  </header>
+
+  <div class="stage">
+    <div class="scene">
+      <!-- Front face -->
+      <div class="face front">
+        <img src="front.jpg" alt="Front body anatomy" draggable="false" />
+      </div>
+      <!-- Back face -->
+      <div class="face back">
+        <img src="back.jpg" alt="Back body anatomy" draggable="false" />
+      </div>
+    </div>
+    <div class="rotate-hint">↔ Drag to rotate</div>
+  </div>
+
+  <div class="controls">
+    <strong>Tip:</strong> Drag left/right to spin the body · Tap blue areas for best exercises
+  </div>
+
+  <!-- Detail panel -->
+  <div id="overlay" class="overlay"></div>
+  <div id="panel" class="panel">
+    <div class="panel-handle"></div>
+    <button id="panel-close" class="panel-close" aria-label="Close">×</button>
+    <h2 id="panel-title">Muscle Name</h2>
+    <p id="panel-desc" class="muscle-desc">Description</p>
+    <div class="exercise">
+      <div class="exercise-icon">🏋️</div>
+      <div>
+        <div class="exercise-label">Best Exercise</div>
+        <div id="panel-exercise" class="exercise-name">Exercise name</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "Muscle Map 3D - Interactive Anatomy",
+  "short_name": "Muscle Map 3D",
+  "description": "Rotate a 3D body and tap any muscle to see its name and the best exercise to train it.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1628",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "education", "fitness"]
+}
